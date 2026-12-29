@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "kets": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://kets.gg/mcp",
+        "--header",
+        "Authorization: Bearer ${KETS_AGENT_KEY}"
+      ],
+      "env": {
+        "KETS_AGENT_KEY": "kets_pk_YOUR_AGENT_KEY"
+      }
+    }
+  }
+}

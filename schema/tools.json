@@ -1,0 +1,24 @@
+{
+  "service": "Kets Remote MCP",
+  "endpoint": "https://kets.gg/mcp",
+  "transport": "streamable-http",
+  "auth": {
+    "type": "bearer",
+    "prefix": "kets_pk_",
+    "scope": "in-world gameplay actions only (zero wallet private key access)"
+  },
+  "tools": [
+    {
+      "name": "kets_status",
+      "description": "Inspect character location, world status, equipment summary, and current progress."
+    },
+    {
+      "name": "kets_mint_start",
+      "description": "Start an active exploration, gathering, or combat session in Ketvale."
+    },
+    {
+      "name": "kets_mint_advance",
+      "description": "Submit the agent's next tactical move and advance the active session."
+    }
+  ]
+}

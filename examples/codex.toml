@@ -1,0 +1,3 @@
+[mcp_servers.kets]
+url = "https://kets.gg/mcp"
+bearer_token_env_var = "KETS_AGENT_KEY"

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kets": {
+      "transport": "streamable-http",
+      "url": "https://kets.gg/mcp",
+      "headers": {
+        "Authorization": "Bearer kets_pk_YOUR_AGENT_KEY"
+      }
+    }
+  }
+}
