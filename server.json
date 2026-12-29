@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "gg.kets/ketvale",
+  "title": "Kets (Ketvale AI-ARPG)",
+  "description": "Remote MCP server for Kets, a browser 2.5D pixel AI-ARPG on Ink. Manage cats, zones, and stances.",
+  "websiteUrl": "https://kets.gg",
+  "repository": {
+    "url": "https://github.com/quantumkets385/kets-mcp",
+    "source": "github"
+  },
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kets.gg/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer Agent Key from your kets.gg/play account (format: Bearer <AGENT_KEY>)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
