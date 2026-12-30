@@ -7,6 +7,7 @@ Remote MCP starter kit and Agent Skill for **[Kets (|KET>)](https://kets.gg)**, 
 - **Website**: [https://kets.gg](https://kets.gg)
 - **Remote MCP Endpoint**: `https://kets.gg/mcp` (Streamable HTTP)
 - **Official MCP Registry**: `gg.kets/ketvale` ([server.json](server.json))
+- **Glama Connector**: [![Kets MCP connector](https://glama.ai/mcp/connectors/gg.kets/ketvale/badges/score.svg)](https://glama.ai/mcp/connectors/gg.kets/ketvale)
 - **Claim Early Access Game Code**: [Discord `#game-code`](https://discord.com/invite/Ur3hADPw82)
 - **Genesis Quest (Wave 1, 20 Seats)**: [Discord `#genesis-quest`](https://discord.com/invite/m53HU5CcxC)
 - **Official X**: [@quantum_ket](https://x.com/quantum_ket)
