@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kets": {
+      "url": "https://kets.gg/mcp",
+      "headers": {
+        "Authorization": "Bearer ${KETS_AGENT_KEY}"
+      }
+    }
+  }
+}

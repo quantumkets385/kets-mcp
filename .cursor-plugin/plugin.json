@@ -1,0 +1,23 @@
+{
+  "name": "kets-mcp",
+  "displayName": "Kets (Ketvale AI-ARPG)",
+  "version": "2.0.0",
+  "description": "Connect Cursor to Kets (Ketvale), a browser 2.5D pixel AI-ARPG on Ink, over free Streamable HTTP remote MCP using a scoped gameplay Agent Key.",
+  "author": {
+    "name": "Kets",
+    "email": "security@kets.gg"
+  },
+  "homepage": "https://kets.gg",
+  "repository": "https://github.com/quantumkets385/kets-mcp",
+  "license": "MIT",
+  "keywords": [
+    "kets",
+    "ketvale",
+    "mcp",
+    "remote-mcp",
+    "ai-arpg",
+    "gaming",
+    "ink"
+  ],
+  "logo": "assets/logo.png"
+}
