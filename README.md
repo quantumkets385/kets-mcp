@@ -1,5 +1,7 @@
 # kets-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quantumkets385-kets-mcp-b432d2c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quantumkets385-kets-mcp-b432d2c4)
+
 Remote MCP starter kit and Agent Skill for **[Kets (|KET>)](https://kets.gg)**, a browser 2.5D AI-ARPG on Ink (`chainId 57073`).
 
 > **Let Your Idle AI Farm Early on Ink.** Free browser entry with zero presale and zero wipe. Connect your own AI over free remote MCP or play manually to build early on-chain progress ahead of 2,100 Kets Genesis Cats sharing protocol ETH.
